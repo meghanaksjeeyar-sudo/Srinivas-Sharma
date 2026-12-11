@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", "Noto Serif Kannada", Georgia, "Times New Roman", serif;
+  --font-editorial: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Kannada", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-devanagari: "Noto Serif Devanagari", Georgia, serif;
+  --font-kannada: "Noto Sans Kannada", "Noto Serif Kannada", sans-serif;
+  --font-kannada-display: "Noto Serif Kannada", "Noto Sans Kannada", serif;
+
+  --color-cream: #FAF6EE;
+  --color-sandstone: #F2EAE0;
+  --color-maroon: #4A1219;
+  --color-maroon-deep: #340B10;
+  --color-saffron: #C85A17;
+  --color-saffron-hover: #B04C10;
+  --color-gold: #B5892E;
+  --color-gold-light: #D4AF37;
+  --color-ink: #231815;
+  --color-ink-muted: #5C4D47;
+  --color-hairline: #E4D7C5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #08140F;
+    color: #F7F2E8;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-devanagari {
+    font-family: var(--font-devanagari);
+  }
+
+  .font-kannada {
+    font-family: var(--font-kannada);
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+
+  .font-kannada-display {
+    font-family: var(--font-kannada-display);
+  }
+}
+
+.temple-border-top {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #B5892E 0px,
+    #B5892E 12px,
+    transparent 12px,
+    transparent 18px,
+    #C85A17 18px,
+    #C85A17 24px,
+    transparent 24px,
+    transparent 30px
+  );
+  height: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
