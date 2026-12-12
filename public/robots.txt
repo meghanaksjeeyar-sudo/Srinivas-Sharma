@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://srinivas-sharma-jeeyar-srirangapatna-purohit-366100572500.asia-southeast1.run.app/sitemap.xml
+Sitemap: https://srinivas-sharma-jeeyar-srirangapatna-purohit.ai.studio/sitemap.xml

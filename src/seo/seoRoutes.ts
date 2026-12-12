@@ -1,5 +1,5 @@
 export const SITE_BASE_URL =
-  'https://srinivas-sharma-jeeyar-srirangapatna-purohit-366100572500.asia-southeast1.run.app';
+  'https://srinivas-sharma-jeeyar-srirangapatna-purohit.ai.studio';
 
 export const DEFAULT_OG_IMAGE_PATH = '/images/srirangapatna-garuda-narayana-crest.png';
 
